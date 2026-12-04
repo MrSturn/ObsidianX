@@ -1,3 +1,20 @@
+# OBSIDIANX
+
+**ObsidianX** — A cybersecurity toolkit for penetration testing, reconnaissance, network analysis and vulnerability assessment.
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?logo=linux&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?logo=metasploit&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
+
+**Reconnaissance • Enumeration • Vulnerability Analysis**
+
+Cybersecurity Research & Security Assessment
+
 # Sumário de Navegação - Guia de Pentest
 
 ## Dominando o Terminal Linux
