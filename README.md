@@ -1,7 +1,7 @@
 # OBSIDIANX
 
 <p align="center">
-  <img src="OBSIDIANX.png" alt="ObsidianX Logo" width="300">
+  <img src="https://raw.githubusercontent.com/MrSturn/ObsidianX/main/OBSIDIANX.png" alt="ObsidianX Logo" width="300">
 </p>
 
 **ObsidianX** — A cybersecurity toolkit for penetration testing, reconnaissance, network analysis and vulnerability assessment.
