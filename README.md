@@ -1,5 +1,9 @@
 # OBSIDIANX
 
+<p align="center">
+  <img src="OBSIDIANX.png" alt="ObsidianX Logo" width="300">
+</p>
+
 **ObsidianX** — A cybersecurity toolkit for penetration testing, reconnaissance, network analysis and vulnerability assessment.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
